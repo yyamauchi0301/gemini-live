@@ -1,0 +1,15 @@
+{
+  "name": "gemini-live-test",
+  "version": "1.0.0",
+  "description": "Gemini Live APIを使用したタクシー配車情報抽出アプリ",
+  "scripts": {
+    "prebuild": "node build-config.js",
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "type": "module"
+}

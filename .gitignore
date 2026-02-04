@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# ログファイル
+response_log_*.json
+
+# 環境変数
+.env
+.env.local
+
+# TypeScript
+*.js.map
+node_modules/
+config.ts  # 自動生成ファイル
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+config.ts
+config.js

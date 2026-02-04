@@ -1,0 +1,5 @@
+google-genai>=0.2.0
+pyaudio>=0.2.14
+# Python 3.11未満の場合に必要
+taskgroup>=1.0.0; python_version<"3.11"
+exceptiongroup>=1.0.0; python_version<"3.11"
